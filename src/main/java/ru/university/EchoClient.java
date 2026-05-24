@@ -27,8 +27,8 @@ public class EchoClient {
 
             String userInput;
             while ((userInput = stdIn.readLine()) != null) {
-                out.println(userInput);          // Отправляем строку серверу
-                String response = in.readLine(); // Читаем ответ от сервера
+                out.println(userInput);
+                String response = in.readLine();
                 System.out.println("Ответ сервера: " + response);
             }
 
